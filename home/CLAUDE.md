@@ -60,7 +60,7 @@ round finding another one in the fix.
   comments, specs, decision records, commit messages, chat.
 - **No personification.** Software, documents, tables, modules, and bills
   do not ask, answer, want, know, decide, care, or expect. Only people do.
-  Make the person the subject ("Edgar picks the property"), or give the
+  Make the person the subject ("Edgar picks the project"), or give the
   object a verb it can honestly take: has, holds, stores, shows, requires,
   lists. "The expense module wants to know which truck" becomes "The
   expense module needs a truck field." Applies to chat, docs, comments,
